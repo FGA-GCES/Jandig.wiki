@@ -35,7 +35,7 @@
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | [#436 - Problem to run Jandig ARTe](https://github.com/memeLab/Jandig/issues/436) |
-| **Pull Request** | Pull Request |
+| **Pull Request** | --- |
 | **O que foi feito** |  Criação da issue, discussão sobre soluções do problema. |
 | **Problemas** | Tempo, problemas de execução do ambiente. |
 | **Solução** | Estudo do código, conversa com mantenedores. |
@@ -44,6 +44,15 @@
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | [#429 - Undesired words and blank spaces](https://github.com/memeLab/Jandig/issues/429) |
+| **Pull Request** | --- |
+| **O que foi feito** | --- |
+| **Problemas** | Dificuldades com o ambiente de desenvolvimento |
+| **Solução** | --- |
+
+### Danilo, Gustavo Afonso e Marcos
+| **Atividade** | **Descrição** |
+| -- | -- |
+| **Issue** | [#428 - No login error message](https://github.com/memeLab/Jandig/issues/428) |
 | **Pull Request** | --- |
 | **O que foi feito** | --- |
 | **Problemas** | Dificuldades com o ambiente de desenvolvimento |
@@ -66,15 +75,6 @@
 | **O que foi feito** | Evolução dos diagramas de classe presentes na documentação do projeto, substituição das imagens pela representação dinâmica com Plant UML no documento de arquitetura. |
 | **Problemas** | Problemas de comunicação e especificação interna causaram  confusão em relação a issue e branch de trabalho.|
 | **Solução** | Foi organizado um super pairing e todos os integrantes das duas issues trabalharam na branch relacionada a issue. |
-
-### Danilo, Gustavo Afonso e Marcos
-| **Atividade** | **Descrição** |
-| -- | -- |
-| **Issue** | [#428 - No login error message](https://github.com/memeLab/Jandig/issues/428) |
-| **Pull Request** | --- |
-| **O que foi feito** | --- |
-| **Problemas** | Dificuldades com o ambiente de desenvolvimento |
-| **Solução** | --- |
 
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
