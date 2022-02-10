@@ -4,73 +4,74 @@
 
 ## Participantes
 
-| Nome | User no github |
+| Nome | User no GitHub |
 | -- | -- |
-| Bruno Félix | [@Bruno-Felix](github.com/Bruno-Felix) |
-| Danilo Domingo | [@Danilow200](github.com/Danilow200) |
-| Edvan Gomes | [@Eddie-gomes](github.com/Eddie-gomes) |
-| Gabrielle Ribeiro | [@Gabrielle-Ribeiro](github.com/Gabrielle-Ribeiro) |
-| Gustavo Afonso | [@GustavoAPS](github.com/GustavoAPS) |
-| Gustavo Duarte | [@gustavoduartemoreira](github.com/gustavoduartemoreira) |
-| Hugo Sobral | [@KiSobral](github.com/KiSobral) |
-| João Pedro José | [@sudjoao](github.com/sudjoao) |
-| Lucas Lima | [@mibasFerraz](github.com/mibasFerraz) |
-| Marcos Diego | [@Marcosdsg](github.com/Marcosdsg) |
-| Nicalo Ribeiro | [@nicaloribeiro](github.com/nicaloribeiro) |
-| Sofia Patrocínio | [@sofiapatrocinio](github.com/sofiapatrocinio) |
-| Victor Amaral | [@VictorAmaralC](github.com/VictorAmaralC) |
+| Bruno Félix | [@Bruno-Felix](https://github.com/Bruno-Felix) |
+| Danilo Domingo | [@Danilow200](https://github.com/Danilow200) |
+| Edvan Gomes | [@Eddie-gomes](https://github.com/Eddie-gomes) |
+| Gabrielle Ribeiro | [@Gabrielle-Ribeiro](https://github.com/Gabrielle-Ribeiro) |
+| Gustavo Afonso | [@GustavoAPS](https://github.com/GustavoAPS) |
+| Gustavo Duarte | [@gustavoduartemoreira](https://github.com/gustavoduartemoreira) |
+| Hugo Sobral | [@KiSobral](https://github.com/KiSobral) |
+| João Pedro José | [@sudjoao](https://github.com/sudjoao) |
+| Lucas Lima | [@mibasFerraz](https://github.com/mibasFerraz) |
+| Marcos Diego | [@Marcosdsg](https://github.com/Marcosdsg) |
+| Nicalo Ribeiro | [@nicaloribeiro](https://github.com/nicaloribeiro) |
+| Sofia Patrocínio | [@sofiapatrocinio](https://github.com/sofiapatrocinio) |
+| Victor Amaral | [@VictorAmaralC](https://github.com/VictorAmaralC) |
 
-## Issues da sprint
+## Issues da Sprint
 
 ### Edvan e Nicalo
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | [#329 - update readme document](https://github.com/memeLab/Jandig/issues/329) |
-| **Pull Request** | Pull Request |
-| **O que foi feito** | A ser escrito. |
-| **Problemas** | A ser escrito. |
-| **Solução** | A ser escrita. |
+| **Pull Request** | [Update Readme Document](https://github.com/memeLab/Jandig/pull/438) |
+| **O que foi feito** | Atualização do README para incluir windows na contribuição do projeto. |
+| **Problemas** | Tempo, problemas de execução do ambiente. |
+| **Solução** | Planilha de organização de tempo. |
 
+### Edvan, Nicalo e Victor
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | [#436 - Problem to run Jandig ARTe](https://github.com/memeLab/Jandig/issues/436) |
 | **Pull Request** | Pull Request |
-| **O que foi feito** | A ser escrito. |
-| **Problemas** | A ser escrito. |
-| **Solução** | A ser escrita. |
+| **O que foi feito** |  Criação da issue, discussão sobre soluções do problema. |
+| **Problemas** | Tempo, problemas de execução do ambiente. |
+| **Solução** | Estudo do código, conversa com mantenedores. |
 
 ### Bruno e Lucas
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | [#429 - Undesired words and blank spaces](https://github.com/memeLab/Jandig/issues/429) |
-| **Pull Request** | bafafa |
-| **O que foi feito** | bafafa |
-| **Problemas** | bafafa |
-| **Solução** | bafafa |
+| **Pull Request** | --- |
+| **O que foi feito** | --- |
+| **Problemas** | Dificuldades com o ambiente de desenvolvimento |
+| **Solução** | --- |
 
 ### Hugo, Sofia e João
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | [#437 - Improve Software Architecture Document](https://github.com/memeLab/Jandig/issues/437) |
-| **Pull Request** | bafafa |
-| **O que foi feito** | bafafa |
-| **Problemas** | bafafa |
-| **Solução** | bafafa |
+| **Pull Request** | [Improve Architecture Document](https://github.com/memeLab/Jandig/pull/439) |
+| **O que foi feito** | Desenvolvimento do Documento de Arquitetura |
+| **Problemas** | Problemas de comunicação e especificação interna causaram  confusão em relação a issue e branch de trabalho.|
+| **Solução** | Foi organizado um super pairing e todos os integrantes das duas issues trabalharam na branch relacionada a issue. |
 
 ### Gabrielle, Gustavo Duarte e Victor
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | Atualizar os diagramas de classe |
-| **Pull Request** | bafafa |
-| **O que foi feito** | bafafa |
-| **Problemas** | bafafa |
-| **Solução** | bafafa |
+| **Pull Request** | [Improve Architecture Document](https://github.com/memeLab/Jandig/pull/439) |
+| **O que foi feito** | Desenvolvimento do Diagrama de Classes |
+| **Problemas** | Problemas de comunicação e especificação interna causaram  confusão em relação a issue e branch de trabalho.|
+| **Solução** | Foi organizado um super pairing e todos os integrantes das duas issues trabalharam na branch relacionada a issue. |
 
 ### Danilo, Gustavo Afonso e Marcos
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | [#428 - No login error message](https://github.com/memeLab/Jandig/issues/437) |
+| **Issue** | [#428 - No login error message](https://github.com/memeLab/Jandig/issues/428) |
 | **Pull Request** | bafafa |
 | **O que foi feito** | bafafa |
-| **Problemas** | bafafa |
+| **Problemas** | Dificuldades com o ambiente de desenvolvimento |
 | **Solução** | bafafa |
