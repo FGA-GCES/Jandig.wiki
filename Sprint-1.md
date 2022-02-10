@@ -54,7 +54,7 @@
 | -- |  -- |
 | **Issue** | [#437 - Improve Software Architecture Document](https://github.com/memeLab/Jandig/issues/437) |
 | **Pull Request** | [Improve Architecture Document](https://github.com/memeLab/Jandig/pull/439) |
-| **O que foi feito** | Desenvolvimento do Documento de Arquitetura |
+| **O que foi feito** | Evolução do tópico de representação arquitetural, evolução do diagrama de pacotes, reorganização da estrutura dos documentos e melhoria na especificação dos casos de uso. |
 | **Problemas** | Problemas de comunicação e especificação interna causaram  confusão em relação a issue e branch de trabalho.|
 | **Solução** | Foi organizado um super pairing e todos os integrantes das duas issues trabalharam na branch relacionada a issue. |
 
@@ -63,15 +63,20 @@
 | -- |  -- |
 | **Issue** | Atualizar os diagramas de classe |
 | **Pull Request** | [Improve Architecture Document](https://github.com/memeLab/Jandig/pull/439) |
-| **O que foi feito** | Desenvolvimento do Diagrama de Classes |
+| **O que foi feito** | Evolução dos diagramas de classe presentes na documentação do projeto, substituição das imagens pela representação dinâmica com Plant UML no documento de arquitetura. |
 | **Problemas** | Problemas de comunicação e especificação interna causaram  confusão em relação a issue e branch de trabalho.|
 | **Solução** | Foi organizado um super pairing e todos os integrantes das duas issues trabalharam na branch relacionada a issue. |
 
 ### Danilo, Gustavo Afonso e Marcos
 | **Atividade** | **Descrição** |
-| -- |  -- |
+| -- | -- |
 | **Issue** | [#428 - No login error message](https://github.com/memeLab/Jandig/issues/428) |
-| **Pull Request** | bafafa |
-| **O que foi feito** | bafafa |
+| **Pull Request** | --- |
+| **O que foi feito** | --- |
 | **Problemas** | Dificuldades com o ambiente de desenvolvimento |
-| **Solução** | bafafa |
+| **Solução** | --- |
+
+## Versionamento
+| **Data** | **Versão** | **Atividade** |**Responsável** |
+| -- | -- | -- | -- |
+| 10/02/2022 | 1.0 | Criação e Desenvolvimento da Wiki Sprint 1 | Todos os Participantes |
