@@ -3,4 +3,5 @@
 - [Home](https://github.com/FGA-GCES/Jandig/wiki)
 
 ## Sprints
+- [Sprint 0](https://github.com/FGA-GCES/Jandig/wiki/Sprint-0)
 - [Sprint 1](https://github.com/FGA-GCES/Jandig/wiki/Sprint-1)
