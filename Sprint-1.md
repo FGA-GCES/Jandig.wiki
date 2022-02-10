@@ -2,6 +2,10 @@
 
 01/02/2022 até 15/02/2022
 
+## Objetivo da Sprint
+
+A Sprint 1 teve como objetivo a ambientação em relação às contribuições no Jandig. Em suma, foram separadas issues que cuidavam de novas documentações, melhoria de documentações ou então correção de bugs. Também foi separada uma issue de correção de problemas em relação à configuração do ambiente, visto a urgência com que esses bugs deveriam ser corrigidos para o desempenho saudável da equipe na disciplina.
+
 ## Participantes
 
 | Nome | User no GitHub |
