@@ -49,9 +49,9 @@ A Sprint 1 teve como objetivo a ambientação em relação às contribuições n
 | -- |  -- |
 | **Issue** | [#429 - Undesired words and blank spaces](https://github.com/memeLab/Jandig/issues/429) |
 | **Pull Request** | --- |
-| **O que foi feito** | --- |
+| **O que foi feito** | Discussão sobre possíveis soluções da issue |
 | **Problemas** | Dificuldades com o ambiente de desenvolvimento |
-| **Solução** | --- |
+| **Solução** | Buscar maneiras de resolver os problemas de ambiente |
 
 ### Danilo, Gustavo Afonso e Marcos
 | **Atividade** | **Descrição** |
@@ -60,7 +60,7 @@ A Sprint 1 teve como objetivo a ambientação em relação às contribuições n
 | **Pull Request** | --- |
 | **O que foi feito** | --- |
 | **Problemas** | Dificuldades com o ambiente de desenvolvimento |
-| **Solução** | --- |
+| **Solução** | Buscar maneiras de resolver os problemas de ambiente |
 
 ### Hugo, Sofia e João
 | **Atividade** | **Descrição** |
