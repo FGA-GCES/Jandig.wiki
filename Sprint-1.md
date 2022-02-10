@@ -35,7 +35,7 @@ A Sprint 1 teve como objetivo a ambientação em relação às contribuições n
 | **Problemas** | Tempo, problemas de execução do ambiente. |
 | **Solução** | Planilha de organização de tempo. |
 
-### Edvan, Nicalo e Victor
+### Edvan, Nicalo, Victor e Gustavo Afonso
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | [#436 - Problem to run Jandig ARTe](https://github.com/memeLab/Jandig/issues/436) |
