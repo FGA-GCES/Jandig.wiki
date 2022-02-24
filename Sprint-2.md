@@ -26,6 +26,16 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 
 ## Issues da Sprint
 
+### Edvan e Gustavo
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Issue** | [Dívida Técnica - #329 - Update README Document] |
+| **Pull Request** | [Update Readme Document](https://github.com/memeLab/Jandig/pull/438) |
+| **O que foi feito** | Foi resolvida os passos para rodar corretamente o projeto, permitindo o desenvolvimento das issues em ICEBOX |
+| **Problemas** | Algumas máquinas não rodam o projeto corretamente |
+| **Solução** | Pareamento entre pessoas que conseguem rodar o projeto com  quem não consegue, pareamento para tentar identificar o problema |
+
+
 ### João e Sofia
 | **Atividade** | **Descrição** |
 | -- |  -- |
