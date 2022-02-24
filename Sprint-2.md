@@ -89,6 +89,16 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 | **Problemas** | -- |
 | **Solução** | Após leituras e pesquisas acerca do tema, desenvolvemos um método pragmático para a comunicação de problemas relacionados a segurança do projeto. Fez-se necessária a leitura de políticas de segurança de outros projetos. |
 
+### Gustavo Duarte e Nicalo
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Issue** | [406 - Clean code and SOLID Refactor and improvement of artwork pages #406](https://github.com/memeLab/Jandig/issues/406) |
+| **Pull Request** | [REVIEW 406 - Refactor and improve jandig artwork pages](https://github.com/memeLab/Jandig/pull/412) |
+| **O que foi feito** | Analisamos o código para verificar se as alterações propostas foram aplicadas corretamente. |
+| **Problemas** | Problema de ambiente dos membros. Dificuldade de visualizar as alterações realizadas no código |
+| **Solução** | __ |
+
+
 ### Pessoa e Pessoa
 | **Atividade** | **Descrição** |
 | -- |  -- |
@@ -105,3 +115,4 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 | 24/02/2022 | 0.2 | Adição da documentação das atividades realizadas | Sofia Patrocínio |
 | 24/02/2022 | 0.3 | Adição da documentação das atividades de Edvan e João Pedro | João Pedro |
 | 24/02/2022 | 0.3 | Adição da documentação das atividades de Bruno e Hugo | Hugo Sobral |
+| 24/02/2022 | 0.3 | Adição da documentação das atividades de Gustavo e Nicalo | Gustavo Moreira |
