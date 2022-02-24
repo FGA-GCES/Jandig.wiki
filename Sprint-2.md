@@ -26,7 +26,7 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 
 ## Issues da Sprint
 
-### Edvan e Gustavo
+### Edvan e Gustavo Afonso
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | [Dívida Técnica - #329 - Update README Document](https://github.com/memeLab/Jandig/pull/438) |
