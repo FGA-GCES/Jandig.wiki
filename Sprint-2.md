@@ -47,7 +47,7 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 ### Edvan e João Pedro Guedes
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | [430](https://github.com/memeLab/Jandig/issues/430) |
+| **Issue** | [430 - The return of "Show a loading gif while the exhibit isn't downloaded yet"](https://github.com/memeLab/Jandig/issues/430) |
 | **Pull Request** | __ |
 | **O que foi feito** | Analisamos o código para identificar qual parte teríamos que modificar, descobrimos que a mudança tem que ser feita no repositório da biblioteca que é usada e não no jandig em si |
 | **Problemas** | Por ter sido a primeira issue que pegamos e por não estarmos abtuados a tecnologia ficamos muito tempo tentando entender o que e onde teríamos que fazer as alterações até perceber que a alteração era em um repositório externo |
@@ -56,7 +56,7 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 ### Edvan e João Pedro Guedes
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | [440](https://github.com/memeLab/Jandig/issues/440) |
+| **Issue** | [440  - Improve signup screen error messages ](https://github.com/memeLab/Jandig/issues/440) |
 | **Pull Request** | https://github.com/memeLab/Jandig/pull/442 |
 | **O que foi feito** | A mensagem de erro estava sendo apresentada de uma maneira que muitas vezes você não percebia que se tratava de um erro em si, foi alterado o design do texto de erro para facilitar a identificação |
 | **Problemas** | Para tentar dar um pouco mais de dinamicidade para a mensagem tentamos usar um alerta do proprio javascript, porém por conta do framework tivemos alguns impedtivos e optamos por fazer uma solução mais simples. |
@@ -65,7 +65,8 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 ### Edvan e João Pedro Guedes
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | [441](https://github.com/memeLab/Jandig/issues/441) |
+| **Issue** | [441 - Add a 'logout' button in User Profile page #441
+](https://github.com/memeLab/Jandig/issues/441) |
 | **Pull Request** | https://github.com/memeLab/Jandig/pull/442  |
 | **O que foi feito** | O botão de logout na plataforma ficava bastante escondido, você só conseguia acessá-lo quando ia em Meu Perfil > Editar Perfil, como não fazia muito sentido o botão estar apenas ali, adicionamos o botão de logout no perfil do usuário |
 | **Problemas** | - |
