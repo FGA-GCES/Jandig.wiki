@@ -80,14 +80,14 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 | **Problemas** | __ |
 | **Solução** | Será elaborado um texto para a aprovação mantenedor e posterior criação da campanha para custear o servidor e o domínio. |
 
-### Pessoa e Pessoa
+### Bruno e Hugo
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | __ |
-| **Pull Request** | __ |
-| **O que foi feito** | __ |
-| **Problemas** | __ |
-| **Solução** | __ |
+| **Issue** | [create a Security Policy](https://github.com/memeLab/Jandig/issues/432) |
+| **Pull Request** | [[REVIEW] #432 - Create Security Policy](https://github.com/memeLab/Jandig/pull/444) |
+| **O que foi feito** | Foi proposto um documento que descreve a política de segurança do projeto. |
+| **Problemas** | -- |
+| **Solução** | Após leituras e pesquisas acerca do tema, desenvolvemos um método pragmático para a comunicação de problemas relacionados a segurança do projeto. Fez-se necessária a leitura de políticas de segurança de outros projetos. |
 
 ### Pessoa e Pessoa
 | **Atividade** | **Descrição** |
@@ -104,3 +104,4 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 | 15/02/2022 | 0.1 | Criação e Desenvolvimento da Wiki Sprint 2 | Hugo Sobral |
 | 24/02/2022 | 0.2 | Adição da documentação das atividades realizadas | Sofia Patrocínio |
 | 24/02/2022 | 0.3 | Adição da documentação das atividades de Edvan e João Pedro | João Pedro |
+| 24/02/2022 | 0.3 | Adição da documentação das atividades de Bruno e Hugo | Hugo Sobral |
