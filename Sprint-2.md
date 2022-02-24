@@ -108,6 +108,14 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 | **Problemas** | Problema de ambiente dos membros. Dificuldade de visualizar as alterações realizadas no código |
 | **Solução** | __ |
 
+### Danilo, Gustavo Afonso e Gabrielle
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Issue** | [428 - no login error message when there's a space in the field](https://github.com/memeLab/Jandig/issues/428) |
+| **Pull Request** | __ |
+| **O que foi feito** | Analisamos o código e tentamos corrigir o bug. |
+| **Problemas** | Problema de ambiente dos membros. Dificuldade em resolver a issue. |
+| **Solução** | __ |
 
 ### Pessoa e Pessoa
 | **Atividade** | **Descrição** |
