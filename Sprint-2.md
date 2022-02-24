@@ -71,14 +71,14 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 | **Problemas** | - |
 | **Solução** | Adição do botão de logout no perfil do usuário |
 
-### Pessoa e Pessoa
+### Gustavo Duarte e Nicalo
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | __ |
+| **Issue** | [196 - Write get involved #196](https://github.com/memeLab/Jandig/issues/196) |
 | **Pull Request** | __ |
-| **O que foi feito** | __ |
+| **O que foi feito** | Entramos em contato com o mantenedor para entender a demanda e ele relatou que será preciso criar um texto para divulgação do projeto e inclusão na plataforma de financiamento recorrente para o projeto. |
 | **Problemas** | __ |
-| **Solução** | __ |
+| **Solução** | Será elaborado um texto para a aprovação mantenedor e posterior criação da campanha para custear o servidor e o domínio. |
 
 ### Pessoa e Pessoa
 | **Atividade** | **Descrição** |
