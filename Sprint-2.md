@@ -65,8 +65,7 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 ### Edvan e João Pedro Guedes
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | [441 - Add a 'logout' button in User Profile page #441
-](https://github.com/memeLab/Jandig/issues/441) |
+| **Issue** | [441 - Add a 'logout' button in User Profile page #441](https://github.com/memeLab/Jandig/issues/441) |
 | **Pull Request** | https://github.com/memeLab/Jandig/pull/442  |
 | **O que foi feito** | O botão de logout na plataforma ficava bastante escondido, você só conseguia acessá-lo quando ia em Meu Perfil > Editar Perfil, como não fazia muito sentido o botão estar apenas ali, adicionamos o botão de logout no perfil do usuário |
 | **Problemas** | - |
