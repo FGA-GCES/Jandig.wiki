@@ -113,8 +113,8 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 | -- |  -- |
 | **Issue** | [428 - no login error message when there's a space in the field](https://github.com/memeLab/Jandig/issues/428) |
 | **Pull Request** | __ |
-| **O que foi feito** | Analisamos o código e tentamos corrigir o bug. |
-| **Problemas** | Problema de ambiente dos membros. Dificuldade em resolver a issue. |
+| **O que foi feito** | Criamos o validador do campo de e-mail que retorna o erro. |
+| **Problemas** | Acreditamos que além disso, esse erro pode ser tratado. |
 | **Solução** | __ |
 
 ### Pessoa e Pessoa
