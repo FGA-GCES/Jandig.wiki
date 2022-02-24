@@ -102,4 +102,5 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 | **Data** | **Versão** | **Atividade** |**Responsável** |
 | -- | -- | -- | -- |
 | 15/02/2022 | 0.1 | Criação e Desenvolvimento da Wiki Sprint 2 | Hugo Sobral |
-| 24/02/2022 | 0.2 | Adição da documentação das atividades de Edvan e João Pedro | João Pedro |
+| 24/02/2022 | 0.2 | Adição da documentação das atividades realizadas | Sofia Patrocínio |
+| 24/02/2022 | 0.3 | Adição da documentação das atividades de Edvan e João Pedro | João Pedro |
