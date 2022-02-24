@@ -26,23 +26,23 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 
 ## Issues da Sprint
 
-### Pessoa e pessoa
+### João e Sofia
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | __ |
-| **Pull Request** | __ |
-| **O que foi feito** | __ |
-| **Problemas** | __ |
-| **Solução** | __ |
+| **Issue** | [Dívida Técnica - #437 - Improve Software Architecture Document](https://github.com/memeLab/Jandig/issues/437) |
+| **Pull Request** | [Improve Architecture Document](https://github.com/memeLab/Jandig/pull/439)  |
+| **O que foi feito** | Melhoria na especificação dos casos de uso, descrição da visão de implementação, atualização do diagrama de pacotes e adição das imagens nas tecnologias. |
+| **Problemas** | Atraso na entrega (dívida técnica da Sprint 1). |
+| **Solução** | Foi dividido as tarefas que ainda faltavam da issue. |
 
-### Pessoa e pessoa
+### Hugo e Sofia
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | __ |
-| **Pull Request** | __ |
-| **O que foi feito** | __ |
-| **Problemas** | __ |
-| **Solução** | __ |
+| **Issue** | Revisar o PR [#395 - Create Profile Page](https://github.com/memeLab/Jandig/pull/395) |
+| **Pull Request** | [Create Profile Page](https://github.com/memeLab/Jandig/pull/443) |
+| **O que foi feito** | O PR foi mergeado com as últimas atualizações na branch Develop e corrigido erros de tradução presentes na tela de perfil. |
+| **Problemas** | Problema de ambiente de um dos membros. |
+| **Solução** | Paring com membro que não teve problemas no ambiente. |
 
 ### Pessoa e Pessoa
 | **Atividade** | **Descrição** |
