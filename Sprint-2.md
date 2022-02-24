@@ -44,14 +44,32 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 | **Problemas** | Problema de ambiente de um dos membros. |
 | **Solução** | Paring com membro que não teve problemas no ambiente. |
 
-### Pessoa e Pessoa
+### Edvan e João Pedro Guedes
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | __ |
+| **Issue** | [430](https://github.com/memeLab/Jandig/issues/430) |
 | **Pull Request** | __ |
-| **O que foi feito** | __ |
-| **Problemas** | __ |
-| **Solução** | __ |
+| **O que foi feito** | Analisamos o código para identificar qual parte teríamos que modificar, descobrimos que a mudança tem que ser feita no repositório da biblioteca que é usada e não no jandig em si |
+| **Problemas** | Por ter sido a primeira issue que pegamos e por não estarmos abtuados a tecnologia ficamos muito tempo tentando entender o que e onde teríamos que fazer as alterações até perceber que a alteração era em um repositório externo |
+| **Solução** | Comentamos na issue essa questão da alteração ser algo externo e um manteneador disse que se quisermos temos liberdade para estar trabalhando no repositório da biblioteca |
+
+### Edvan e João Pedro Guedes
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Issue** | [440](https://github.com/memeLab/Jandig/issues/440) |
+| **Pull Request** | https://github.com/memeLab/Jandig/pull/442 |
+| **O que foi feito** | A mensagem de erro estava sendo apresentada de uma maneira que muitas vezes você não percebia que se tratava de um erro em si, foi alterado o design do texto de erro para facilitar a identificação |
+| **Problemas** | Para tentar dar um pouco mais de dinamicidade para a mensagem tentamos usar um alerta do proprio javascript, porém por conta do framework tivemos alguns impedtivos e optamos por fazer uma solução mais simples. |
+| **Solução** | Foi alterado o design do texto de erro para facilitar a identificação |
+
+### Edvan e João Pedro Guedes
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Issue** | [441](https://github.com/memeLab/Jandig/issues/441) |
+| **Pull Request** | https://github.com/memeLab/Jandig/pull/442  |
+| **O que foi feito** | O botão de logout na plataforma ficava bastante escondido, você só conseguia acessá-lo quando ia em Meu Perfil > Editar Perfil, como não fazia muito sentido o botão estar apenas ali, adicionamos o botão de logout no perfil do usuário |
+| **Problemas** | - |
+| **Solução** | Adição do botão de logout no perfil do usuário |
 
 ### Pessoa e Pessoa
 | **Atividade** | **Descrição** |
@@ -84,3 +102,4 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 | **Data** | **Versão** | **Atividade** |**Responsável** |
 | -- | -- | -- | -- |
 | 15/02/2022 | 0.1 | Criação e Desenvolvimento da Wiki Sprint 2 | Hugo Sobral |
+| 24/02/2022 | 0.2 | Adição da documentação das atividades de Edvan e João Pedro | João Pedro |
