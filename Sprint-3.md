@@ -75,11 +75,13 @@ A Sprint 3 tem como objetivo dar continuidade às contribuições da disciplina 
 | -- |  -- |
 | **Issue** | [430 - The return of "Show a loading gif while the exhibit isn't downloaded yet"](https://github.com/memeLab/Jandig/issues/430) |
 | **Pull Request** | --  |
-| **O que foi feito** | -- |
-| **Problemas** | -- |
+| **O que foi feito** | Foi iniciado o trabalho no repositório da biblioteca ar-gif, porém houve uma série de problemas que fizeram com que o pareamento não conseguisse desenvolver a issue. |
+| **Problemas** | O primeiro problema enfrentado pelo pareamento foi descobrir como testar a biblioteca, pois na documentação apenas ensinava a maneira de compilar as mudanças realizadas, mas não mostrava onde ocorreriam os testes, após entender como testar, o pareamento tentou realizar os testes porém a imagem não estava sendo reconhecida pela biblioteca, para tentar contornar este problema o pareamento fez a alteração no arquivo de comparação de imagem para o mesmo que estava sendo utilizado no Jandig, porém mesmo assim não funcinou. A partir disso, tentou-se fazer a conexão local entre a biblioteca e o projeto Jandig para utilizar o ambiente de desenvolvimento no teste mas também não conseguiram realizar esta conexão.  |
 | **Solução** | -- |
+
 
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
 | -- | -- | -- | -- |
 | 10/03/2022 | 0.1 | Criação e Desenvolvimento da Wiki Sprint 3 | Hugo Sobral |
+| 10/03/2022 | 0.2 | Criação e Desenvolvimento da Wiki Sprint 3 | João Pedro e Edvan |
