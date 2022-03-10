@@ -39,7 +39,7 @@ A Sprint 3 tem como objetivo dar continuidade às contribuições da disciplina 
 | -- |  -- |
 | **Issue** | Revisar e corrigir o Pull Request [412](https://github.com/memeLab/Jandig/pull/412) |
 | **Pull Request** | [406 - Refactor and improve jandig artwork pages](https://github.com/memeLab/Jandig/pull/412)  |
-| **O que foi feito** | Leitura do código |
+| **O que foi feito** | Leitura do código e inicio dos testes |
 | **Problemas** | recuperação do código dos outros repositórios (que não o principal) e entendimento do código realizado pelos estudantes do semestre anterior |
 | **Solução** | em desenvolvimento |
 
