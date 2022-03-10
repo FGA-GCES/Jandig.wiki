@@ -59,7 +59,7 @@ A Sprint 3 tem como objetivo dar continuidade às contribuições da disciplina 
 | **Pull Request** | -- |
 | **O que foi feito** | Remoção das palavras indesejadas e remoção do espaço em branco |
 | **Problemas** | O espaço em branco na verdade é um quadrado que não estava aparecendo |
-| **Solução** | -- |
+| **Solução** | Em desenvolvimento |
 
 ### Danilo, Gustavo Afonso e Gabrielle
 | **Atividade** | **Descrição** |
