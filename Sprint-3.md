@@ -66,8 +66,8 @@ A Sprint 3 tem como objetivo dar continuidade às contribuições da disciplina 
 | -- |  -- |
 | **Issue** | [428 - no login error message when there's a space in the field](https://github.com/memeLab/Jandig/issues/428) |
 | **Pull Request** | -- |
-| **O que foi feito** | -- |
-| **Problemas** | -- |
+| **O que foi feito** | O problema foi corrigido conforme especificado na issue. |
+| **Problemas** | O problema descrito na issue não é replicável em todo navegador. |
 | **Solução** | -- |
 
 ### Edvan e João
