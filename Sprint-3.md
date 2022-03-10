@@ -39,18 +39,18 @@ A Sprint 3 tem como objetivo dar continuidade às contribuições da disciplina 
 | -- |  -- |
 | **Issue** | Revisar e corrigir o Pull Request [412](https://github.com/memeLab/Jandig/pull/412) |
 | **Pull Request** | [406 - Refactor and improve jandig artwork pages](https://github.com/memeLab/Jandig/pull/412)  |
-| **O que foi feito** | -- |
-| **Problemas** | -- |
-| **Solução** | -- |
+| **O que foi feito** | Leitura do código |
+| **Problemas** | recuperação do código dos outros repositórios (que não o principal) e entendimento do código realizado pelos estudantes do semestre anterior |
+| **Solução** | em desenvolvimento |
 
-### Victor
+### Gustavo Moreira, Nícalo e Victor
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | Revisar o PR [383](https://github.com/memeLab/Jandig/pull/383) |
 | **Pull Request** | [367 - Fix frontend error message for duplicated exhibit name and slugs](https://github.com/memeLab/Jandig/pull/383) |
-| **O que foi feito** | -- |
-| **Problemas** | -- |
-| **Solução** | -- |
+| **O que foi feito** | Correção do texto presente nas mensagens para o usuário e tradução |
+| **Problemas** | rodar o sistema em todas as máquinas, recuperação do código dos outros repositórios (que não o principal) e entendimento do código realizado pelos estudantes do semestre anterior |
+| **Solução** | Em desenvolvimento |
 
 ### Bruno e Lucas
 | **Atividade** | **Descrição** |
