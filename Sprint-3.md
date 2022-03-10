@@ -57,8 +57,8 @@ A Sprint 3 tem como objetivo dar continuidade às contribuições da disciplina 
 | -- |  -- |
 | **Issue** | [429 - undesired words and blank space](https://github.com/memeLab/Jandig/issues/429) |
 | **Pull Request** | -- |
-| **O que foi feito** | -- |
-| **Problemas** | -- |
+| **O que foi feito** | Remoção das palavras indesejadas e remoção do espaço em branco |
+| **Problemas** | O espaço em branco na verdade é um quadrado que não estava aparecendo |
 | **Solução** | -- |
 
 ### Danilo, Gustavo Afonso e Gabrielle
@@ -68,7 +68,7 @@ A Sprint 3 tem como objetivo dar continuidade às contribuições da disciplina 
 | **Pull Request** | -- |
 | **O que foi feito** | O problema foi corrigido conforme especificado na issue. |
 | **Problemas** | O problema descrito na issue não é replicável em todo navegador. |
-| **Solução** | -- |
+| **Solução** | Em desenvolvimento |
 
 ### Edvan e João
 | **Atividade** | **Descrição** |
