@@ -117,14 +117,14 @@ A Sprint 2 tem como objetivo a resolução das pendências da Sprint 1 e dar con
 | **Problemas** | Acreditamos que além disso, esse erro pode ser tratado. |
 | **Solução** | __ |
 
-### Pessoa e Pessoa
+### Bruno e Lucas
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | __ |
-| **Pull Request** | __ |
-| **O que foi feito** | __ |
-| **Problemas** | __ |
-| **Solução** | __ |
+| **Issue** | Dívida técnica - [429 - undesired words and blank space](https://github.com/memeLab/Jandig/issues/429) |
+| **Pull Request** | [REVIEW 429 - Undesired words and blank space](https://github.com/memeLab/Jandig/pull/447) |
+| **O que foi feito** | Remoção das palavras indesejadas e remoção do espaço em branco |
+| **Problemas** | O espaço em branco na verdade é um quadrado que não estava aparecendo |
+| **Solução** | Aceita |
 
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
