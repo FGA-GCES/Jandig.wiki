@@ -4,6 +4,7 @@
 
 ## Objetivo da Sprint
 
+Esta sprint teve como objetivo dar continuidade às contribuições no projeto e realizar as melhorias mapeadas em sprints anteriores. Esta sprint também teve como primeiro contato as revisões, por parte da comunidade Jandig, de PR's feitos anteriormente na disciplina, desta forma, a implementação das mudanças apontadas nas revisões também foi um objetivo.
 
 ## Participantes
 
@@ -87,9 +88,21 @@
 | **Problemas** | rodar o sistema em todas as máquinas, recuperação do código dos outros repositórios (que não o principal) e entendimento do código realizado pelos estudantes do semestre anterior |
 | **Solução** | Finalizada. |
 
+## Correção das mudanças apontadas nos PR's
+
+### Hugo e Sofia
+| **Pull Request** | **Descrição** | **Estado** |
+| -- | -- | -- |
+| [376 - Create profile page](https://github.com/memeLab/Jandig/pull/443) | Remoção de código inutilizado | Aberto |
+
+| **Pull Request** | **Descrição** | **Estado** |
+| -- | -- | -- |
+| [445 - Fix prospector errors](https://github.com/memeLab/Jandig/pull/446) | Solução de violações de código que passaram em branco e criação de documentação sobre o processo e a ferramenta | Merjado |
+
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
 | -- | -- | -- | -- |
 | 23/03/2022 | 0.1 | Criação e Desenvolvimento da Wiki Sprint 4 | Gabrielle Ribeiro |
 | 23/03/2022 | 0.2 | Adição de informações sobre a Issue 261 | João Pedro Guedes |
-| 23/03/2022 | 0.3 | Adição do link do PR da Issue 261 e informações da Issue 241 | Sofia Patrocínio |
+| 24/03/2022 | 0.3 | Adição do link do PR da Issue 261 e informações da Issue 241 | Sofia Patrocínio |
+| 24/03/2022 | 0.4 | Adição do objetivo da sprint e da sessão de evoluções feitas em PR's anteriores | Hugo Sobral |
