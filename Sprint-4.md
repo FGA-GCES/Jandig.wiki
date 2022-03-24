@@ -63,7 +63,7 @@
 ### Sofia
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | [241](https://github.com/memeLab/Jandig/issues/241) |
+| **Issue** | [update translation .po](https://github.com/memeLab/Jandig/issues/241) |
 | **Pull Request** | [241 - Update translation](https://github.com/memeLab/Jandig/pull/453) |
 | **O que foi feito** | Ajuste na tradução de mensagens de erro em português |
 | **Problemas** | - |
@@ -72,7 +72,7 @@
 ### Hugo Sobral, João Pedro Guedes e Sofia
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | [261](https://github.com/memeLab/Jandig/issues/261) |
+| **Issue** | [As an user, I want to start writting a name of an exhibition and see it, so I don't need to find it in a long drop-down menu.](https://github.com/memeLab/Jandig/issues/261) |
 | **Pull Request** | [261 - Improve dropdown menu exhibition](https://github.com/memeLab/Jandig/pull/454) |
 | **O que foi feito** | Criação de um novo componente, através das classes do django, que possui o comportamento de listagem e pesquisa de exibições.. |
 | **Problemas** | Dificuldade em entender como estava sendo criado o componente atual, dificuldade de documentação do django sobre a criação de elementos do tipo datalist. |
