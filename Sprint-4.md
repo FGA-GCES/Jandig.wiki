@@ -60,11 +60,20 @@
 | **Problemas** | - |
 | **Solução** | - |
 
+### Sofia
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Issue** | [241](https://github.com/memeLab/Jandig/issues/241) |
+| **Pull Request** | [241 - Update translation](https://github.com/memeLab/Jandig/pull/453) |
+| **O que foi feito** | Ajuste na tradução de mensagens de erro em português |
+| **Problemas** | - |
+| **Solução** | Mudança na tradução de mensagens de erro |
+
 ### Hugo Sobral, João Pedro Guedes e Sofia
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | [261](https://github.com/memeLab/Jandig/issues/261) |
-| **Pull Request** |  |
+| **Pull Request** | [261 - Improve dropdown menu exhibition](https://github.com/memeLab/Jandig/pull/454) |
 | **O que foi feito** | Criação de um novo componente, através das classes do django, que possui o comportamento de listagem e pesquisa de exibições.. |
 | **Problemas** | Dificuldade em entender como estava sendo criado o componente atual, dificuldade de documentação do django sobre a criação de elementos do tipo datalist. |
 | **Solução** | Criação de uma classe que retorna um input com o datalist e uma classe que retorna um form com esse datalist |
@@ -83,3 +92,4 @@
 | -- | -- | -- | -- |
 | 23/03/2022 | 0.1 | Criação e Desenvolvimento da Wiki Sprint 4 | Gabrielle Ribeiro |
 | 23/03/2022 | 0.2 | Adição de informações sobre a Issue 261 | João Pedro Guedes |
+| 23/03/2022 | 0.3 | Adição do link do PR da Issue 261 e informações da Issue 241 | Sofia Patrocínio |
