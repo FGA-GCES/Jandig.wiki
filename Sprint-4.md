@@ -69,7 +69,14 @@
 | **Problemas** | Dificuldade em entender como estava sendo criado o componente atual, dificuldade de documentação do django sobre a criação de elementos do tipo datalist. |
 | **Solução** | Criação de uma classe que retorna um input com o datalist e uma classe que retorna um form com esse datalist |
 
-
+### Gustavo Moreira, Nícalo e Victor
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Issue** | Revisar o PR [383](https://github.com/memeLab/Jandig/pull/383) |
+| **Pull Request** | [367 - Fix frontend error message for duplicated exhibit name and slugs](https://github.com/memeLab/Jandig/pull/383) |
+| **O que foi feito** | Correção do texto presente nas mensagens para o usuário e tradução. Verificação de nomes duplicados e tradução dos textos presentes nas mensagens |
+| **Problemas** | rodar o sistema em todas as máquinas, recuperação do código dos outros repositórios (que não o principal) e entendimento do código realizado pelos estudantes do semestre anterior |
+| **Solução** | Finalizada. |
 
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
