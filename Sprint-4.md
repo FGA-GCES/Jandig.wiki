@@ -82,7 +82,7 @@ Esta sprint teve como objetivo dar continuidade às contribuições no projeto e
 ### Gustavo Moreira, Nícalo e Victor
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Issue** | Revisar o PR [383](https://github.com/memeLab/Jandig/pull/383) |
+| **Issue** | Revisar o PR 367 - Fix frontend error message for duplicated exhibit name and slugs #383 |
 | **Pull Request** | [367 - Fix frontend error message for duplicated exhibit name and slugs](https://github.com/memeLab/Jandig/pull/456) |
 | **O que foi feito** | Correção do texto presente nas mensagens para o usuário e tradução. Verificação de nomes duplicados e tradução dos textos presentes nas mensagens |
 | **Problemas** | recuperação do código dos outros repositórios (da disciplina em semestres anteriores) e entendimento do código realizado pelos estudantes do semestre anterior para realização da alteração solicitada |
