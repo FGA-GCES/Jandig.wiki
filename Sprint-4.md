@@ -103,7 +103,7 @@ Esta sprint teve como objetivo dar continuidade às contribuições no projeto e
 | **Issue** | [289 - As an artist, I want to receive a warning when I try to upload the wrong file format, so I can publish the right one](https://github.com/memeLab/Jandig/issues/289) |
 | **Pull Request** | -- |
 | **O que foi feito** | -- |
-| **Problemas** | O programa não avisa quando se tenta fazer upload de um arquivo não aceito. |
+| **Problemas** | O programa não avisa quando se tenta fazer upload de um tipo arquivo não aceito. |
 | **Solução** | -- |
 
 ## Correção das mudanças apontadas nos PR's
