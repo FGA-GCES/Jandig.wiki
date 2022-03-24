@@ -60,7 +60,7 @@
 | **Problemas** | - |
 | **Solução** | - |
 
-### Hugo Sobral João Pedro Guedes
+### Hugo Sobral, João Pedro Guedes e Sofia
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | [261](https://github.com/memeLab/Jandig/issues/261) |
