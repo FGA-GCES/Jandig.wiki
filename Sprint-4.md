@@ -102,11 +102,11 @@ Esta sprint teve como objetivo dar continuidade às contribuições no projeto e
 ### Hugo e Sofia
 | **Pull Request** | **Descrição** | **Estado** |
 | -- | -- | -- |
-| [376 - Create profile page](https://github.com/memeLab/Jandig/pull/443) | Remoção de código inutilizado | Aberto |
+| [376 - Create profile page](https://github.com/memeLab/Jandig/pull/443) | Remoção de código inutilizado | Mergeado |
 
 | **Pull Request** | **Descrição** | **Estado** |
 | -- | -- | -- |
-| [445 - Fix prospector errors](https://github.com/memeLab/Jandig/pull/446) | Solução de violações de código que passaram em branco e criação de documentação sobre o processo e a ferramenta | Merjado |
+| [445 - Fix prospector errors](https://github.com/memeLab/Jandig/pull/446) | Solução de violações de código que passaram em branco e criação de documentação sobre o processo e a ferramenta | Mergeado |
 
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
