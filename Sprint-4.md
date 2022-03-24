@@ -99,6 +99,15 @@ Esta sprint teve como objetivo dar continuidade às contribuições no projeto e
 | -- | -- | -- |
 | [445 - Fix prospector errors](https://github.com/memeLab/Jandig/pull/446) | Solução de violações de código que passaram em branco e criação de documentação sobre o processo e a ferramenta | Merjado |
 
+### Bruno e Lucas
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Issue** | Dívida técnica - [429 - undesired words and blank space](https://github.com/memeLab/Jandig/issues/429) |
+| **Pull Request** | [REVIEW 429 - Undesired words and blank space](https://github.com/memeLab/Jandig/pull/447) |
+| **O que foi feito** | Remoção das palavras indesejadas e remoção do espaço em branco |
+| **Problemas** | O espaço em branco na verdade é um quadrado que não estava aparecendo |
+| **Solução** | Aceita |
+
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
 | -- | -- | -- | -- |
