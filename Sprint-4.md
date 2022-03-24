@@ -97,6 +97,15 @@ Esta sprint teve como objetivo dar continuidade às contribuições no projeto e
 | **Problemas** | O espaço em branco na verdade é um quadrado que não estava aparecendo |
 | **Solução** | Remoção de duas classes div que estavam gerando as palavras indesejadas e o problema do blank space |
 
+### Bruno, Lucas e Edvan
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Issue** | [289 - As an artist, I want to receive a warning when I try to upload the wrong file format, so I can publish the right one](https://github.com/memeLab/Jandig/issues/289) |
+| **Pull Request** | -- |
+| **O que foi feito** | -- |
+| **Problemas** | O programa não avisa quando se tenta fazer upload de um arquivo não aceito. |
+| **Solução** | -- |
+
 ## Correção das mudanças apontadas nos PR's
 
 ### Hugo e Sofia
