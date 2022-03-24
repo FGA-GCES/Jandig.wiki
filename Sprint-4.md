@@ -60,8 +60,19 @@
 | **Problemas** | - |
 | **Solução** | - |
 
+### Hugo Sobral João Pedro Guedes
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Issue** | [261](https://github.com/memeLab/Jandig/issues/261) |
+| **Pull Request** |  |
+| **O que foi feito** | Criação de um novo componente, através das classes do django, que possui o comportamento de listagem e pesquisa de exibições.. |
+| **Problemas** | Dificuldade em entender como estava sendo criado o componente atual, dificuldade de documentação do django sobre a criação de elementos do tipo datalist. |
+| **Solução** | Criação de uma classe que retorna um input com o datalist e uma classe que retorna um form com esse datalist |
+
+
 
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
 | -- | -- | -- | -- |
 | 23/03/2022 | 0.1 | Criação e Desenvolvimento da Wiki Sprint 4 | Gabrielle Ribeiro |
+| 23/03/2022 | 0.2 | Adição de informações sobre a Issue 261 | João Pedro Guedes |
