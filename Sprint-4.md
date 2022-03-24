@@ -85,8 +85,8 @@ Esta sprint teve como objetivo dar continuidade às contribuições no projeto e
 | **Issue** | Revisar o PR [383](https://github.com/memeLab/Jandig/pull/383) |
 | **Pull Request** | [367 - Fix frontend error message for duplicated exhibit name and slugs](https://github.com/memeLab/Jandig/pull/456) |
 | **O que foi feito** | Correção do texto presente nas mensagens para o usuário e tradução. Verificação de nomes duplicados e tradução dos textos presentes nas mensagens |
-| **Problemas** | rodar o sistema em todas as máquinas, recuperação do código dos outros repositórios (que não o principal) e entendimento do código realizado pelos estudantes do semestre anterior |
-| **Solução** | Finalizada. |
+| **Problemas** | recuperação do código dos outros repositórios (da disciplina em semestres anteriores) e entendimento do código realizado pelos estudantes do semestre anterior para realização da alteração solicitada |
+| **Solução** | Alteração dos textos e traduções solicitadas e correção das mensagens de erro para nome e slugs. E alteração da exhibit |
 
 ## Correção das mudanças apontadas nos PR's
 
