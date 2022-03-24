@@ -95,7 +95,7 @@ Esta sprint teve como objetivo dar continuidade às contribuições no projeto e
 | **Pull Request** | [REVIEW 429 - Undesired words and blank space](https://github.com/memeLab/Jandig/pull/447) |
 | **O que foi feito** | Remoção das palavras indesejadas e remoção do espaço em branco |
 | **Problemas** | O espaço em branco na verdade é um quadrado que não estava aparecendo |
-| **Solução** | Removemos duas classes div que estavam gerando as palavras indesejadas e o problema do blank space |
+| **Solução** | Remoção de duas classes div que estavam gerando as palavras indesejadas e o problema do blank space |
 
 ## Correção das mudanças apontadas nos PR's
 
