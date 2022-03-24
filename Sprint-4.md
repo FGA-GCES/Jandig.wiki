@@ -52,7 +52,7 @@ Esta sprint teve como objetivo dar continuidade às contribuições no projeto e
 | **Problemas** | - |
 | **Solução** | - |
 
-### Gustavo Afonso, Gustavo Duarte, Gabrielle
+### Gustavo Afonso, Gustavo Duarte, Gabrielle, Edvan
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | [Problem to Run Jandig ARte](https://github.com/memeLab/Jandig/issues/436) |
