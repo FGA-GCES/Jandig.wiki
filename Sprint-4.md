@@ -83,7 +83,7 @@ Esta sprint teve como objetivo dar continuidade às contribuições no projeto e
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Issue** | Revisar o PR [383](https://github.com/memeLab/Jandig/pull/383) |
-| **Pull Request** | [367 - Fix frontend error message for duplicated exhibit name and slugs](https://github.com/memeLab/Jandig/pull/383) |
+| **Pull Request** | [367 - Fix frontend error message for duplicated exhibit name and slugs](https://github.com/memeLab/Jandig/pull/456) |
 | **O que foi feito** | Correção do texto presente nas mensagens para o usuário e tradução. Verificação de nomes duplicados e tradução dos textos presentes nas mensagens |
 | **Problemas** | rodar o sistema em todas as máquinas, recuperação do código dos outros repositórios (que não o principal) e entendimento do código realizado pelos estudantes do semestre anterior |
 | **Solução** | Finalizada. |
@@ -106,3 +106,4 @@ Esta sprint teve como objetivo dar continuidade às contribuições no projeto e
 | 23/03/2022 | 0.2 | Adição de informações sobre a Issue 261 | João Pedro Guedes |
 | 24/03/2022 | 0.3 | Adição do link do PR da Issue 261 e informações da Issue 241 | Sofia Patrocínio |
 | 24/03/2022 | 0.4 | Adição do objetivo da sprint e da sessão de evoluções feitas em PR's anteriores | Hugo Sobral |
+| 24/03/2022 | 0.5 | Adição de informações e link PR's 456 | Gustavo Duarte Moreira |
