@@ -33,7 +33,16 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 | **Problemas** | O código estava com alguns problemas em relação aos nomes das funções, pois elas não informavam claramente o que a função era responsável, existiam blocos de repetições de código, e além disso algumas das partes do código não seguiam a mesma convenção.|
 | **Solução** | Aplicação dos conceitos de nomeclatura, aplicação de convenções e refatoração de função para evitar repetições.|
 
+### Bruno Félix
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Branch** | [clean-code-bruno-felix](https://github.com/FGA-GCES/Jandig/tree/refactor/clean-code-bruno-felix) |
+| **O que foi feito** | Aplicação da técnica de clean code - DRY: no arquivo models src/ARte/core/models.py |
+| **Problemas** | O código havia repetição de manipulação das medidas(scale e position) |
+| **Solução** | Aplicação dos conceitos de DRY (Don’t Repeat Yourself) e refatoração da manipulação dessas medidas|
+
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
 | -- | -- | -- | -- |
 | 07/04/2022 | 0.1 | Criação e Desenvolvimento da Wiki Sprint 5 | João Pedro Guedes |
+| 07/04/2022 | 0.1 | Inserção de implementação | Bruno Félix |
