@@ -45,4 +45,4 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 | **Data** | **Versão** | **Atividade** |**Responsável** |
 | -- | -- | -- | -- |
 | 07/04/2022 | 0.1 | Criação e Desenvolvimento da Wiki Sprint 5 | João Pedro Guedes |
-| 07/04/2022 | 0.1 | Inserção de implementação | Bruno Félix |
+| 07/04/2022 | 0.2 | Inserção de implementações | Todos os integrantes |
