@@ -28,7 +28,7 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 ### João Pedro Guedes
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Branch** | []() |
+| **Branch** | [solid-cleancode-joaopedroguedes](https://github.com/FGA-GCES/Jandig/tree/solid-cleancode-joaopedroguedes) |
 | **O que foi feito** | Aplicação de técnicas do clean code e solid no arquivo  src/ARte/core/views.py |
 | **Problemas** | O código estava com alguns problemas em relação aos nomes das funções, pois elas não informavam claramente o que a função era responsável, existiam blocos de repetições de código, e além disso algumas das partes do código não seguiam a mesma convenção.|
 | **Solução** | Aplicação dos conceitos de nomeclatura, aplicação de convenções e refatoração de função para evitar repetições.|
