@@ -65,7 +65,7 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 | **Problemas** | O código possuia funções que tinha múltiplas responsabilidades.|
 | **Solução** | Refatoração da função clean_password em 2 partes do código, aplicando o conceito de single responsability principle.|
 
-### Sofia Patrocício
+### Sofia Patrocínio
 | **Atividade** | **Descrição** |
 | -- |  -- |
 | **Branch** | [clean-code-users-view-refactor](https://github.com/FGA-GCES/Jandig/tree/clean-code-users-view-refactor) |
