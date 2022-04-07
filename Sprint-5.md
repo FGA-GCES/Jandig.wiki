@@ -84,7 +84,7 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 ### Edvan Gomes
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Branch** | [clean-code-eddie-gomes] |
+| **Branch** | [clean-code-eddie-gomes](https://github.com/FGA-GCES/Jandig/tree/clean-code-eddie-gomes) |
 | **O que foi feito** | Aplicação de técnicas do clean code e solid no arquivo src/ARte/core/forms.py |
 | **Problemas** | A classe LoginForm tem alguns condicionais redundantes |
 | **Solução** | Refatoração da classe removendo os condicionais |
