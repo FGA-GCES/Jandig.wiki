@@ -57,6 +57,23 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 | **Problemas** | O código possuía uma baixa quantidade de variaveis inutilizadas e comentarios desnecessarios |
 | **Solução** | Remocao das variaveis que nao estavam sendo utilizadas, revisao dos comentarios e reorganizacao de import`s em documentos |
 
+### Gustavo Afonso Pires Severo
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Branch** | [refactor/fix-forms](https://github.com/FGA-GCES/Jandig/tree/refactor/fix-forms) |
+| **O que foi feito** | Aplicação de técnicas do clean code e solid no arquivo src/ARte/core/forms.py |
+| **Problemas** | O código estava fora da convenção PEP8 do python e contava com blocos lógicos desnecessários e ou repetidos.|
+| **Solução** | Refatoração da função clean_username em 2 partes do código e padronização para o a convenção de código do python.|
+
+
+### Gabrielle Ribeiro Gomes
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Branch** | [refactor/fix-forms](https://github.com/FGA-GCES/Jandig/tree/refactor/fix-forms) |
+| **O que foi feito** | Aplicação de técnicas do clean code e solid no arquivo src/ARte/core/forms.py |
+| **Problemas** | O código possuia funções que tinha múltiplas responsabilidades.|
+| **Solução** | Refatoração da função clean_password em 2 partes do código, aplicando o conceito de single responsability principle.|
+
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
 | -- | -- | -- | -- |
