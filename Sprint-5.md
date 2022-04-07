@@ -49,14 +49,6 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 | **Problemas** | O código possuía funções com muitas responsabilidades e funções anônimas onde não ficava claro o que estavam fazendo |
 | **Solução** | As funções com muitas responsabilidades tiveram trechos extraídos para criação de funções menores e com nomes explícitos a respeito do que fazem e, no caso das funções anônimas, foram criadas novas funções com nomes explícitos e que são chamadas no lugar das anônimas|
 
-### Victor Amaral
-| **Atividade** | **Descrição** |
-| -- |  -- |
-| **Branch** | [cleanCode_SOLID_Victor](https://github.com/FGA-GCES/Jandig/tree/cleanCode_SOLID_Victor) |
-| **O que foi feito** | Aplicação de técnicas do SOLID para limpeza do codigo |
-| **Problemas** | O código possuía uma baixa quantidade de variaveis inutilizadas e comentarios desnecessarios |
-| **Solução** | Remocao das variaveis que nao estavam sendo utilizadas, revisao dos comentarios e reorganizacao de import`s em documentos |
-
 ### Gustavo Afonso Pires Severo
 | **Atividade** | **Descrição** |
 | -- |  -- |
@@ -64,7 +56,6 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 | **O que foi feito** | Aplicação de técnicas do clean code e solid no arquivo src/ARte/core/forms.py |
 | **Problemas** | O código estava fora da convenção PEP8 do python e contava com blocos lógicos desnecessários e ou repetidos.|
 | **Solução** | Refatoração da função clean_username em 2 partes do código e padronização para o a convenção de código do python.|
-
 
 ### Gabrielle Ribeiro Gomes
 | **Atividade** | **Descrição** |
@@ -82,7 +73,6 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 | **Problemas** | O arquivo apresentava várias linhas duplicadas, espaços mal identados e repetição e complexidade de códigos desnecessários |
 | **Solução** | A partir do princípio da responsabilidade única, foram separadas novas funções para trechos de códigos repetidos. Também, com o auxílio de ferramentas que medem a code health do projeto, funcionalidade que vai de acordo com o clean code, foram removidas linhas e trechos de código que feriam o padrão de escrita da linguagem. |
 
-
 ### Hugo
 | **Atividade** | **Descrição** |
 | -- |  -- |
@@ -98,6 +88,15 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 | **O que foi feito** | Aplicação de técnicas do clean code e solid no arquivo src/ARte/core/forms.py |
 | **Problemas** | A classe LoginForm tem alguns condicionais redundantes |
 | **Solução** | Refatoração da classe removendo os condicionais |
+
+### Victor Amaral
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Branch** | [cleanCode_SOLID_Victor](https://github.com/FGA-GCES/Jandig/tree/cleanCode_SOLID_Victor) |
+| **O que foi feito** | Aplicação de técnicas do SOLID para limpeza do codigo |
+| **Problemas** | O código possuía uma baixa quantidade de variaveis inutilizadas e comentarios desnecessarios |
+| **Solução** | Remocao das variaveis que nao estavam sendo utilizadas, revisao dos comentarios e reorganizacao de import`s em documentos |
+
 
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
