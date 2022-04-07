@@ -1,0 +1,39 @@
+## Data
+
+24/03/2022 até 07/04/2022
+
+## Objetivo da Sprint
+
+Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projeto, onde cada aluno individualmente fez alguma contribuição.
+
+## Participantes
+
+| Nome | User no GitHub |
+| -- | -- |
+| Bruno Félix | [@Bruno-Felix](https://github.com/Bruno-Felix) |
+| Danilo Domingo | [@Danilow200](https://github.com/Danilow200) |
+| Edvan Gomes | [@Eddie-gomes](https://github.com/Eddie-gomes) |
+| Gabrielle Ribeiro | [@Gabrielle-Ribeiro](https://github.com/Gabrielle-Ribeiro) |
+| Gustavo Afonso | [@GustavoAPS](https://github.com/GustavoAPS) |
+| Gustavo Duarte | [@gustavoduartemoreira](https://github.com/gustavoduartemoreira) |
+| Hugo Sobral | [@KiSobral](https://github.com/KiSobral) |
+| João Pedro José | [@sudjoao](https://github.com/sudjoao) |
+| Lucas Lima | [@mibasFerraz](https://github.com/mibasFerraz) |
+| Nicalo Ribeiro | [@nicaloribeiro](https://github.com/nicaloribeiro) |
+| Sofia Patrocínio | [@sofiapatrocinio](https://github.com/sofiapatrocinio) |
+| Victor Amaral | [@VictorAmaralC](https://github.com/VictorAmaralC) |
+
+## Issues da Sprint
+
+### João Pedro Guedes
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Branch** | []() |
+| **O que foi feito** | Aplicação de técnicas do clean code e solid no arquivo  src/ARte/core/views.py |
+| **Problemas** | O código estava com alguns problemas em relação aos nomes das funções, pois elas não informavam claramente o que a função era responsável, existiam blocos de repetições de código, e além disso algumas das partes do código não seguiam a mesma convenção.|
+| **Solução** | Aplicação dos conceitos de nomeclatura, aplicação de convenções e refatoração de função para evitar repetições.|
+
+## Versionamento
+| **Data** | **Versão** | **Atividade** |**Responsável** |
+| -- | -- | -- | -- |
+| 07/04/2022 | 0.1 | Criação e Desenvolvimento da Wiki Sprint 5 | João Pedro Guedes |
