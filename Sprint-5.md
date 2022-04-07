@@ -74,6 +74,23 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 | **Problemas** | O código possuia funções que tinha múltiplas responsabilidades.|
 | **Solução** | Refatoração da função clean_password em 2 partes do código, aplicando o conceito de single responsability principle.|
 
+### Sofia Patrocício
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Branch** | [clean-code-users-view-refactor](https://github.com/FGA-GCES/Jandig/tree/clean-code-users-view-refactor) |
+| **O que foi feito** | Diminuição de linhas duplicadas, criação de funções para evitar a duplicação de código e separação de responsabilidades do código |
+| **Problemas** | O arquivo apresentava várias linhas duplicadas, espaços mal identados e repetição e complexidade de códigos desnecessários |
+| **Solução** | A partir do princípio da responsabilidade única, foram separadas novas funções para trechos de códigos repetidos. Também, com o auxílio de ferramentas que medem a code health do projeto, funcionalidade que vai de acordo com o clean code, foram removidas linhas e trechos de código que feriam o padrão de escrita da linguagem. |
+
+
+### Hugo
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Branch** | [clean-code-users-view-refactor](https://github.com/FGA-GCES/Jandig/tree/clean-code-users-view-refactor) |
+| **O que foi feito** | Simplificação de complexidade assintótica do código, exclusão de duplicação de código e nomeação de trechos de código. |
+| **Problemas** | O código, além de má formatação, apresentava trechos com complexidade desnecessária, alta repetição de código além de um código excessivamente longo, o que indica uma violação do princípio da responsabilidade única. |
+| **Solução** | Foram identificados trechos de código que se repetiam ao longo de várias etapas do código e separadas em funções próprias. Também, foram criados arquivos que tinham como responsabilidade agrupar um conjunto de funções com um mesmo propósito. Este trabalho teve o cuidado para, também, diminuir o número de linhas para deixar as funções o mais concisas possíveis. Além disso, os códigos, que antes eram longos trechos, foram passados para funções que agora podem ser lidas apenas como passos dentro do código de escopo maior. |
+
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
 | -- | -- | -- | -- |
