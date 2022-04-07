@@ -47,7 +47,7 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 | **Branch** | [clean-code-nicaloribeiro](https://github.com/FGA-GCES/Jandig/tree/clean-code-nicaloribeiro) |
 | **O que foi feito** | Aplicação de técnicas de clean code nos arquivos src/ARte/core/static/js/pdfGenerator.js e src/ARte/core/static/js/threex-arpatternfile.js |
 | **Problemas** | O código possuía funções com muitas responsabilidades e funções anônimas onde não ficava claro o que estavam fazendo |
-| **Solução** | As funções com muitas responsabilidades tiveram trechos extraídos para criação de funções menores e com nomes explícitos a respeito do que fazem e nas funções anônimas, foram criadas novas funções com nomes explícitos e que são chamadas no lugar das anônimas|
+| **Solução** | As funções com muitas responsabilidades tiveram trechos extraídos para criação de funções menores e com nomes explícitos a respeito do que fazem e, no caso das funções anônimas, foram criadas novas funções com nomes explícitos e que são chamadas no lugar das anônimas|
 
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
