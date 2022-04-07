@@ -52,7 +52,7 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 ### Victor Amaral
 | **Atividade** | **Descrição** |
 | -- |  -- |
-| **Branch** | [cleanCode_SOLID_VictorAmaral](https://github.com/FGA-GCES/Jandig/tree/cleanCode_SOLID_victor) |
+| **Branch** | [cleanCode_SOLID_Victor](https://github.com/FGA-GCES/Jandig/tree/cleanCode_SOLID_Victor) |
 | **O que foi feito** | Aplicação de técnicas do SOLID para limpeza do codigo |
 | **Problemas** | O código possuía uma baixa quantidade de variaveis inutilizadas e comentarios desnecessarios |
 | **Solução** | Remocao das variaveis que nao estavam sendo utilizadas, revisao dos comentarios e reorganizacao de import`s em documentos |
