@@ -91,6 +91,14 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 | **Problemas** | O código, além de má formatação, apresentava trechos com complexidade desnecessária, alta repetição de código além de um código excessivamente longo, o que indica uma violação do princípio da responsabilidade única. |
 | **Solução** | Foram identificados trechos de código que se repetiam ao longo de várias etapas do código e separadas em funções próprias. Também, foram criados arquivos que tinham como responsabilidade agrupar um conjunto de funções com um mesmo propósito. Este trabalho teve o cuidado para, também, diminuir o número de linhas para deixar as funções o mais concisas possíveis. Além disso, os códigos, que antes eram longos trechos, foram passados para funções que agora podem ser lidas apenas como passos dentro do código de escopo maior. |
 
+### Edvan Gomes
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Branch** | [clean-code-eddie-gomes] |
+| **O que foi feito** | Aplicação de técnicas do clean code e solid no arquivo src/ARte/core/forms.py |
+| **Problemas** | A classe LoginForm tem alguns condicionais redundantes |
+| **Solução** | Refatoração da classe removendo os condicionais |
+
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
 | -- | -- | -- | -- |
