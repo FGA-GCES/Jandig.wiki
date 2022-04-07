@@ -49,6 +49,14 @@ Esta sprint teve como objetivo aplicar conceitos do clean code e SOLID no projet
 | **Problemas** | O código possuía funções com muitas responsabilidades e funções anônimas onde não ficava claro o que estavam fazendo |
 | **Solução** | As funções com muitas responsabilidades tiveram trechos extraídos para criação de funções menores e com nomes explícitos a respeito do que fazem e, no caso das funções anônimas, foram criadas novas funções com nomes explícitos e que são chamadas no lugar das anônimas|
 
+### Victor Amaral
+| **Atividade** | **Descrição** |
+| -- |  -- |
+| **Branch** | [cleanCode_SOLID_VictorAmaral](https://github.com/FGA-GCES/Jandig/tree/cleanCode_SOLID_VictorAmaral) |
+| **O que foi feito** | Aplicação de técnicas do SOLID para limpeza do codigo |
+| **Problemas** | O código possuía uma baixa quantidade de variaveis inutilizadas e comentarios desnecessarios |
+| **Solução** | Remocao das variaveis que nao estavam sendo utilizadas, revisao dos comentarios e reorganizacao de import`s em documentos |
+
 ## Versionamento
 | **Data** | **Versão** | **Atividade** |**Responsável** |
 | -- | -- | -- | -- |
