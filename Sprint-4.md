@@ -88,15 +88,6 @@ Esta sprint teve como objetivo dar continuidade às contribuições no projeto e
 | **Problemas** | recuperação do código dos outros repositórios (da disciplina em semestres anteriores) e entendimento do código realizado pelos estudantes do semestre anterior para realização da alteração solicitada |
 | **Solução** | Alteração dos textos e traduções solicitadas e correção das mensagens de erro para nome e slugs. E alteração da exhibit |
 
-### Bruno e Lucas
-| **Atividade** | **Descrição** |
-| -- |  -- |
-| **Issue** | Dívida técnica - [429 - undesired words and blank space](https://github.com/memeLab/Jandig/issues/429) |
-| **Pull Request** | [REVIEW 429 - Undesired words and blank space](https://github.com/memeLab/Jandig/pull/447) |
-| **O que foi feito** | Remoção das palavras indesejadas e remoção do espaço em branco |
-| **Problemas** | O espaço em branco na verdade é um quadrado que não estava aparecendo |
-| **Solução** | Remoção de duas classes div que estavam gerando as palavras indesejadas e o problema do blank space |
-
 ### Bruno, Lucas e Edvan
 | **Atividade** | **Descrição** |
 | -- |  -- |
